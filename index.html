@@ -615,11 +615,11 @@ footer p { font-size: 13px; color: var(--ink-dim); font-weight: 600; }
   <div class="hero-emoji">🍔</div>
   <div class="hero-eyebrow">✨ Plano de 10 dias · Avançado → Mestre</div>
   <h1>Do Claude.ai ao agente <span class="hand">autônomo</span></h1>
-  <p class="hero-sub">Treinamento personalizado pro stack do Cabana Burger — SAP B1, Symphony, Office 365 — com foco em CFO, Supply Chain, Fábrica, Jurídico e TI. Uma hora por dia, casos práticos desde o primeiro dia.</p>
+  <p class="hero-sub">Treinamento personalizado pro CFO do Cabana Burger — Claude.ai + Code + Cowork + n8n — com foco em Financeiro, Supply Chain, Fábrica, Jurídico e TI. Uma hora por dia, casos práticos desde o primeiro dia.</p>
   <div class="hero-meta">
-    <span>📅 Dia 0 + 10 dias</span>
+    <span>📅 Dia 0 + 10 + Second Brain</span>
     <span>⏱️ 1h por dia</span>
-    <span>🚀 Do zero ao deploy</span>
+    <span>🚀 Do zero a agentes rodando sozinhos</span>
   </div>
 </header>
 
@@ -631,9 +631,9 @@ footer p { font-size: 13px; color: var(--ink-dim); font-weight: 600; }
   <a href="#d4" class="day-pill">📊 04 · DRE</a>
   <a href="#d5" class="day-pill">🧩 05 · Skills</a>
   <a href="#d6" class="day-pill">☁️ 06 · Cowork</a>
-  <a href="#d7" class="day-pill">🔌 07 · MCP</a>
+  <a href="#d7" class="day-pill">🔌 07 · Conectores</a>
   <a href="#d8" class="day-pill">📦 08 · Supply</a>
-  <a href="#d9" class="day-pill">🤖 09 · Autônomo</a>
+  <a href="#d9" class="day-pill">🔗 09 · n8n</a>
   <a href="#d10" class="day-pill">♻️ 10 · Contínuo</a>
   <a href="#d11" class="day-pill brain">🧠 11 · Second Brain</a>
   <a href="#bonus" class="day-pill bonus">⭐ Pós-10</a>
@@ -763,11 +763,11 @@ footer p { font-size: 13px; color: var(--ink-dim); font-weight: 600; }
     <span class="day-badge">📅 DIA 01</span>
     <span class="day-time">~60 min</span>
   </div>
-  <h2><span class="emoji">🗺️</span>Mapa mental: onde cada Claude vive</h2>
-  <p class="day-why">Antes de instalar nada, você precisa de um mapa. Os "Claudes" que você vai usar são o mesmo cérebro em três corpos diferentes — cada um com superpoderes distintos.</p>
+  <h2><span class="emoji">🗺️</span>Mapa mental: as 4 ferramentas do seu arsenal</h2>
+  <p class="day-why">Antes de instalar nada, você precisa de um mapa. Seu kit é de 4 ferramentas trabalhando juntas — três "Claudes" (mesmo cérebro em corpos diferentes) + um orquestrador visual. Cada uma resolve um tipo de problema. Saber quando usar cada uma é metade do jogo.</p>
 
   <div class="section">
-    <h3>O que é cada um</h3>
+    <h3>O que é cada uma</h3>
     <div class="cards-grid">
       <div class="card-opt">
         <div class="card-icon">💬</div>
@@ -784,14 +784,61 @@ footer p { font-size: 13px; color: var(--ink-dim); font-weight: 600; }
         <h5>Claude Cowork</h5>
         <p>Claude com computador próprio na nuvem + apps (Gmail, Outlook, Drive). Pra tarefas longas em background.</p>
       </div>
+      <div class="card-opt orange">
+        <div class="card-icon">🔗</div>
+        <h5>n8n</h5>
+        <p>Orquestrador visual (tipo Power Automate + IA). Conecta tudo, roda em schedule, sem código. <em>Entra no Dia 09.</em></p>
+      </div>
     </div>
-    <div class="callout"><strong>🍔 Analogia burger:</strong> Claude.ai é o atendente do balcão (responde rápido). Claude Code é o cozinheiro na sua cozinha (manipula seus ingredientes). Claude Cowork é um gerente terceirizado com cozinha própria (você manda a missão, ele volta com o prato pronto).</div>
+    <div class="callout"><strong>🍔 Analogia burger:</strong> Claude.ai é o atendente do balcão (responde rápido). Claude Code é o cozinheiro na sua cozinha (manipula seus ingredientes). Claude Cowork é um gerente terceirizado com cozinha própria (você manda a missão, ele volta com o prato pronto). E o n8n é o <strong>sistema de esteiras e avisos da cozinha</strong> — conecta tudo, dispara quem precisa, e garante que nada caia no chão.</div>
   </div>
 
   <div class="section">
-    <h3>O que é um "agente autônomo"</h3>
-    <p>Agente = Claude + ferramentas + objetivo + permissão pra agir em loop. Em vez de você pedir uma coisa de cada vez, você dá uma <strong>missão</strong> (ex: "toda segunda, puxe o faturamento do Symphony, compare com a meta, e me mande email se desviar mais de 8%") e ele resolve sozinho: pensa, age, observa, ajusta e age de novo.</p>
-    <p>Diferença do Power Automate: Power Automate segue fluxograma fixo. Agente <strong>decide o fluxo na hora</strong> com base no que encontra.</p>
+    <h3>Qual usar em cada situação</h3>
+    <table class="ref">
+      <tr><th>Situação</th><th>Ferramenta</th></tr>
+      <tr><td>"Me explica/escreve/analisa X agora"</td><td>💬 Claude.ai</td></tr>
+      <tr><td>"Mexe nesses arquivos do meu PC / abre essa planilha"</td><td>🛠️ Claude Code</td></tr>
+      <tr><td>"Pesquise X na web e monte relatório em Google Doc"</td><td>☁️ Cowork</td></tr>
+      <tr><td>"Entre no meu Outlook/Drive e faça X"</td><td>☁️ Cowork</td></tr>
+      <tr><td>"Toda segunda 7h, execute X sem eu pedir"</td><td>🔗 n8n</td></tr>
+      <tr><td>"Quando chegar email de Y, faça Z automaticamente"</td><td>🔗 n8n</td></tr>
+      <tr><td>"Puxa dados do Power BI/SQL e analisa"</td><td>🔗 n8n + Claude API</td></tr>
+    </table>
+  </div>
+
+  <div class="section">
+    <h3>O que é um "agente autônomo", na prática</h3>
+    <p>Agente autônomo é qualquer coisa que roda <strong>sem você pedir</strong> e <strong>decide o que fazer</strong> com base no que encontra. Você vai construir agentes no seu stack desses 10 dias de 3 formas crescentes de autonomia:</p>
+    <div class="big-num-grid">
+      <div class="big-num-card">
+        <div class="num">01</div>
+        <h6>☁️ Cowork com missão</h6>
+        <p>Você delega uma missão continuada pro Cowork ("toda segunda 8h, faça X"). Ele executa com inteligência na hora. Zero código. <strong>Onde você começa.</strong></p>
+      </div>
+      <div class="big-num-card">
+        <div class="num">02</div>
+        <h6>🔗 n8n + Claude API</h6>
+        <p>Workflow visual que dispara em schedule ou evento, puxa dados (Sheets, Power BI, email), manda pro Claude analisar, entrega resultado. Pouco código, muita potência. <strong>Seu cavalo de batalha.</strong></p>
+      </div>
+      <div class="big-num-card">
+        <div class="num">03</div>
+        <h6>🛠️ Claude Code em schedule</h6>
+        <p>Seus skills/agentes locais rodando via Task Scheduler do Windows. Pra casos onde o dado é local e confidencial. <strong>Complemento pontual.</strong></p>
+      </div>
+    </div>
+    <div class="callout info"><strong>ℹ️ Sobre o Claude Agent SDK:</strong> é a opção de código puro pra agentes sofisticados. Fica de fora desses 10 dias — a combinação Cowork + n8n resolve 90% dos casos reais sem a complexidade. SDK entra no Pós-10 <em>só se um caso específico exigir</em>.</div>
+  </div>
+
+  <div class="section">
+    <h3>Seu stack final depois dos 10 dias</h3>
+    <div class="diagram"><span class="hl">ANÁLISE PONTUAL</span>         → 💬 Claude.ai (web/mobile)
+<span class="hl">TRABALHO COM ARQUIVOS</span>    → 🛠️ Claude Code (seu PC)
+<span class="hl">PESQUISA + APPS</span>          → ☁️ Cowork (desktop/mobile)
+<span class="hl2">AUTOMAÇÃO AGENDADA</span>       → 🔗 n8n (Docker local ou VM)
+                              ├─ chama Claude via API
+                              ├─ conecta Outlook/Sheets/Power BI/SQL
+                              └─ roda sem você</div>
   </div>
 
   <div class="mission">
@@ -801,8 +848,9 @@ footer p { font-size: 13px; color: var(--ink-dim); font-weight: 600; }
       <li><strong>Instale o Node.js.</strong> Motor que o Claude Code precisa. Vá em <code class="inline">nodejs.org</code> → baixe a versão LTS → next-next-finish. No PowerShell, digite <code class="inline">node --version</code>. Se aparecer <code class="inline">v20.x.x</code>, funcionou ✨</li>
       <li><strong>Confirme plano Claude.</strong> Entre em <code class="inline">claude.ai</code> → Settings → Billing. Precisa ser Pro, Team ou Max.</li>
       <li><strong>Crie <code class="inline">C:\cabana-claude</code>.</strong> Com 5 subpastas: <code class="inline">01-financeiro</code>, <code class="inline">02-supply</code>, <code class="inline">03-experimentos</code>, <code class="inline">04-juridico</code>, <code class="inline">05-ti</code>.</li>
+      <li><strong>(Opcional pro Dia 09) Instale Docker Desktop.</strong> Vai em <code class="inline">docker.com/products/docker-desktop</code>. Next-next-finish. Reinicia o PC. Vai precisar pra rodar o n8n na sua máquina no Dia 09. Se quiser adiantar, instala agora; senão, pode deixar pro dia.</li>
     </ol>
-    <p style="margin-top: 14px; color: var(--ink-dim); font-size: 14px;"><em>⏱️ Tempo total: ~30 min. O resto da hora: leia o dia 2 pra já chegar com contexto.</em></p>
+    <p style="margin-top: 14px; color: var(--ink-dim); font-size: 14px;"><em>⏱️ Tempo total: ~30–45 min. O resto da hora: leia o dia 2 pra já chegar com contexto.</em></p>
   </div>
 </section>
 
@@ -1201,63 +1249,99 @@ Planilha <code class="inline">relatorio-99taxi-[YYYY-MM].xlsx</code> com:
     <span class="day-badge">📅 DIA 07</span>
     <span class="day-time">~60 min</span>
   </div>
-  <h2><span class="emoji">🔌</span>MCP — conectando Claude aos seus sistemas</h2>
-  <p class="day-why">MCP (Model Context Protocol) é o padrão que permite Claude conversar direto com apps. É a cola que transforma "chatbot que fala" em "assistente que age".</p>
+  <h2><span class="emoji">🔌</span>Conectores e bases: Claude conversa com seus sistemas</h2>
+  <p class="day-why">Até aqui Claude leu arquivos que você coloca na frente dele. Hoje você libera pra ele buscar direto no Outlook, Excel online, Power BI, Google Drive, GitHub. E mais importante: aprende o princípio certo — <strong>você não integra com SAP/Symphony; você integra com as bases onde os dados já chegam</strong>.</p>
 
   <div class="section">
-    <h3>O que é MCP em uma frase</h3>
-    <p>Adaptador universal. Cada app que fala MCP (Gmail, Notion, HubSpot, Linear, Asana, Microsoft 365, GitHub) vira uma "tool" que Claude pode usar. Conecta uma vez; funciona em Code, Cowork e na API.</p>
-    <div class="diagram"><span class="hl">CLAUDE</span>
-  │
-  ├── MCP: <span class="hl2">Microsoft 365</span>  → Outlook, Excel online, Teams
-  ├── MCP: <span class="hl2">GitHub</span>         → seus repos, PRs, issues
-  ├── MCP: <span class="hl2">Notion</span>         → bases de conhecimento
-  └── MCP: <span class="hl3">custom</span>         → seu próprio pra SAP B1 ou Symphony</div>
+    <h3>A arquitetura realista pro seu caso</h3>
+    <p>Quando a maioria das pessoas pensa "integrar Claude com SAP", imagina ligar direto. Na prática, a arquitetura que funciona é outra:</p>
+    <div class="diagram"><span class="hl">SAP B1</span>  ─┐
+<span class="hl">Symphony</span> ─┼─→  <span class="hl2">[time de BI cuida]</span>  ─→  <span class="hl3">Power BI / SQL / Sheets / Excel</span>
+             │                                          │
+             └─ exports agendados ──────────────────────┤
+                                                         ▼
+                                              <span class="hl">Claude (via conectores)</span>
+                                                         │
+                                                         ▼
+                                              <span class="hl2">Análise / Relatório / Email</span></div>
+    <p style="margin-top: 14px;">As vantagens dessa abordagem: <strong>(1)</strong> você não precisa de projeto de dev, <strong>(2)</strong> não quebra nada crítico no ERP, <strong>(3)</strong> o time de BI continua dono da fonte de dados, <strong>(4)</strong> Claude lê via conector já pronto (Microsoft 365, Google) que é seguro e auditável.</p>
   </div>
 
   <div class="section">
-    <h3>Conectando no Claude.ai</h3>
-    <p>Na web: <strong>Settings → Connectors</strong>. Sugestão na sua ordem:</p>
+    <h3>Os conectores MCP já prontos que você precisa conhecer</h3>
+    <p><strong>MCP</strong> (Model Context Protocol) é o padrão que deixa Claude conversar com apps. Você conecta uma vez no Claude.ai; funciona em chat e Cowork.</p>
+    <table class="ref">
+      <tr><th>Conector</th><th>O que você ganha</th></tr>
+      <tr><td>Microsoft 365</td><td>Outlook (emails, calendário), Excel online, SharePoint, Teams. <strong>Prioridade 1</strong> pro Cabana.</td></tr>
+      <tr><td>Google Drive</td><td>Docs, Sheets, Drive inteiro. Útil se você compartilha docs com parceiros externos.</td></tr>
+      <tr><td>GitHub</td><td>Repos, issues, PRs. Pro seu lado TI: review de código, abrir tickets.</td></tr>
+      <tr><td>Notion</td><td>Base de conhecimento, se você ou o time usa.</td></tr>
+      <tr><td>Asana / Linear / Monday</td><td>Gestão de projetos, se já usa.</td></tr>
+    </table>
+    <p><strong>O que NÃO existe pronto:</strong> conector direto pra SAP B1 ou Oracle Symphony. Construir um é projeto de dev (2+ semanas). Pelos 10 dias, você <em>ignora</em> isso — acessa dados deles via planilhas exportadas ou via Power BI.</p>
+  </div>
+
+  <div class="section">
+    <h3>Power BI e SQL: onde Claude brilha mesmo</h3>
+    <p>Se o Cabana tem Power BI, você tem um ouro em potencial. Três caminhos pra Claude consumir:</p>
     <ol class="steps">
-      <li><strong>Microsoft 365</strong> — seu Outlook/Excel/Teams. Prioridade máxima.</li>
-      <li><strong>GitHub</strong> — você já publica automações lá. Claude pode ler, criar PRs, abrir issues.</li>
-      <li><strong>Notion</strong> (se usar) — base de conhecimento jurídica e de processos.</li>
-      <li><strong>Google Drive</strong> (se usar) — docs compartilhados com parceiros.</li>
+      <li><strong>Export automático via schedule.</strong> Peça pro time de BI configurar export semanal/diário em Excel ou CSV pra uma pasta do SharePoint/OneDrive. Claude lê via conector Microsoft 365. Zero código, zero risco.</li>
+      <li><strong>Power BI REST API (via n8n no Dia 09).</strong> Power BI tem API que devolve dados de datasets em JSON. n8n conecta nela, puxa dado fresco, manda pro Claude. Quando você tem isso, os relatórios ficam "vivos" — Claude sempre puxa o dado do momento.</li>
+      <li><strong>SQL direto (se o BI expõe).</strong> Se o time de BI tem um banco (SQL Server, Postgres, BigQuery) onde os dados do SAP/Symphony ficam consolidados, Claude via n8n consegue rodar queries. Isso é o nirvana — Claude tipo "quanto faturamos em outubro na unidade X?" e ele executa SQL e responde.</li>
     </ol>
+    <div class="callout tip" style="margin-top: 14px;"><strong>💡 Dica pro CFO:</strong> nenhum desses caminhos precisa você "mexer no SAP". Você só precisa saber <em>o que existe hoje</em>. É por isso que a missão de hoje é parte técnica, parte conversa com o time de BI.</div>
   </div>
 
   <div class="section">
-    <h3>🏆 O MCP custom — onde mora o ouro</h3>
-    <p>SAP B1 e Oracle Symphony não têm MCP pronto. Mas os dois têm <strong>APIs</strong>. Você pode criar um servidor MCP custom (ou pedir pro seu time de TI) que expõe endpoints tipo <code class="inline">get_faturamento_por_unidade</code>, <code class="inline">get_estoque_sku</code>, <code class="inline">get_ruptura_fornecedor</code>. Aí Claude pergunta seus sistemas em linguagem natural.</p>
-    <p>Projeto de ~2 semanas com dev. É o endgame.</p>
+    <h3>Kit de perguntas pro seu time de BI</h3>
+    <p>Agenda 30 min com o responsável pelo BI do Cabana. Essas perguntas fazem você sair da reunião com o mapa do terreno:</p>
+    <ol class="steps">
+      <li><strong>Quais ferramentas de BI/analytics usamos hoje?</strong> (Power BI, Looker, Metabase, Qlik, Tableau, outro)</li>
+      <li><strong>Os dados do SAP B1 e Symphony chegam em algum data warehouse ou banco centralizado?</strong> Qual? (SQL Server, Azure Synapse, BigQuery, Snowflake, outro)</li>
+      <li><strong>Qual a frequência de atualização?</strong> Tempo real, diária, semanal?</li>
+      <li><strong>Existe algum export recorrente (Excel/CSV) pra SharePoint, OneDrive ou Drive que eu pudesse usar?</strong> Se sim, me dá acesso.</li>
+      <li><strong>Se eu precisar de um novo relatório exportado automaticamente, qual o processo?</strong> (Quanto tempo leva, quem aprova, quanto custa)</li>
+      <li><strong>O Power BI tem dataset publicado que eu possa consumir via API?</strong> (Se sim, preciso de app registration no Azure AD com permissões de leitura)</li>
+      <li><strong>Temos alguma política interna sobre IA consumir dados do BI?</strong> (LGPD, classificação de dados, quem pode acessar o quê)</li>
+      <li><strong>Qual o jeito mais simples, hoje, de eu ter faturamento semanal por unidade num arquivo que atualize sozinho?</strong></li>
+    </ol>
+    <div class="callout info" style="margin-top: 14px;"><strong>💼 Framing da conversa:</strong> apresenta assim — "estou construindo automações pessoais pra CFO com IA, quero fazer do jeito certo dentro do que já temos. Não quero criar sistema novo; quero usar o que o BI já produz." Isso desarma qualquer resistência natural do time de TI/BI.</div>
   </div>
 
   <div class="mission">
     <div class="mission-label">🎯 Missão do Dia 07</div>
-    <h4>Conectar e mapear</h4>
+    <h4>Conectar, mapear e conversar com BI</h4>
     <ol class="steps">
-      <li>Conecte Microsoft 365 e GitHub no Claude.ai (Settings → Connectors).</li>
-      <li>Teste no chat: <em>"Quais são os 5 últimos commits nos meus repos?"</em> e <em>"Resuma as 3 últimas conversas de email com [fornecedor X]"</em>.</li>
-      <li>Abra Claude.ai novo e faça o exercício estratégico:
-        <div class="prompt">Sou CFO do Cabana Burger, uso SAP B1 e Oracle Symphony. Me ajude a fazer um mapa das 10 operações mais repetitivas que eu (ou meu time) faço nesses sistemas, que se virassem um MCP custom me dariam maior ROI de tempo economizado. Pra cada uma: descreva a operação, estime frequência semanal, tempo gasto atual, e prioridade (Alta/Média/Baixa).</div>
+      <li><strong>Conecte Microsoft 365 e GitHub no Claude.ai</strong> (Settings → Connectors → Add). Autorize.</li>
+      <li><strong>Teste de sanidade</strong> no chat:
+        <div class="prompt">Liste os 10 emails mais recentes do meu Outlook e me resuma quais merecem resposta hoje. Pra cada um, diga o remetente, assunto, e um resumo em uma linha.</div>
       </li>
-      <li>Guarde esse mapa. É a roadmap dos próximos 90 dias.</li>
+      <li><strong>Teste o conector Excel online:</strong>
+        <div class="prompt">Tenho uma planilha no OneDrive chamada "[nome da planilha]". Abra, me liste as abas, e me dê um resumo do que tem em cada uma.</div>
+      </li>
+      <li><strong>Agende a conversa com BI.</strong> Manda o kit de perguntas por email antes — o cara chega preparado e a conversa rende em 30 min. Anota as respostas em <code class="inline">C:\cabana-claude\05-ti\mapa-bi.md</code>.</li>
+      <li><strong>Exercício estratégico</strong> — com o mapa de BI em mãos, rode:
+        <div class="prompt">Segue mapa do BI do Cabana [cole o conteúdo de mapa-bi.md]. Sou CFO, uso SAP B1 e Oracle Symphony indiretamente via BI. Me ajude a fazer um mapa das 10 análises/relatórios que eu faço periodicamente e que se virassem automações com Claude me dariam maior ROI de tempo. Pra cada uma: descreva a análise, fonte de dados (qual arquivo/dataset do BI), frequência, tempo gasto hoje, prioridade (Alta/Média/Baixa), e complexidade de automatizar (1-5).</div>
+      </li>
+      <li>Salve em <code class="inline">05-ti\roadmap-automacoes.md</code>. Esse é o backlog dos próximos 90 dias.</li>
     </ol>
   </div>
+
+  <div class="callout warn"><strong>⚠️ O que deixar pro Pós-10:</strong> construir conector MCP custom pra SAP B1 ou Symphony. É projeto caro, demorado, e raramente o melhor ROI quando você tem BI decente. Se depois dos 10 dias você concluir que vale o investimento, aí sim vira projeto formal com dev.</div>
 
   <div class="mission bonus">
     <div class="mission-label">💻 Bônus TI · Dia 07</div>
     <h4>Claude como seu engenheiro de TI</h4>
     <p>Como responsável por TI, você recebe demandas tipo "preciso de um script que...", "por que essa integração quebrou?", "revisa essa config". Claude Code é absurdamente bom nisso.</p>
     <ol class="steps">
-      <li>Conecte GitHub no Claude.ai e teste:
+      <li>Com GitHub conectado, teste:
         <div class="prompt">Liste meus repositórios e me resuma o estado de cada um: última atividade, issues abertas, PRs pendentes, e se tem algo aparentemente abandonado que valeria arquivar.</div>
       </li>
       <li>Pegue seu Power Automate + Claude API que está no GitHub. Abra a pasta no Claude Code:
         <div class="prompt">Revise o código com olho crítico: (1) onde há riscos de segurança (chaves expostas, falta de validação, logs com dados sensíveis); (2) o que melhoraria em tratamento de erro; (3) o que eu poderia adicionar de melhoria; (4) sugestões pra documentar melhor.</div>
       </li>
-      <li>Exercício de TI — diagnóstico de log:
-        <div class="prompt">Vou te colar um log de erro do [SAP B1 / Symphony / Power Automate]. Analise e me diga: causa provável, como reproduzir, como corrigir, e como prevenir no futuro.</div>
+      <li>Exercício — diagnóstico de log:
+        <div class="prompt">Vou te colar um log de erro do [Power Automate / SharePoint / qualquer integração]. Analise e me diga: causa provável, como reproduzir, como corrigir, e como prevenir no futuro.</div>
       </li>
       <li>Exercício avançado — infra básica:
         <div class="prompt">Crie um script PowerShell que: (1) faz backup das planilhas críticas do Cabana em C:\backup\ com timestamp; (2) gera log de execução; (3) manda email pra mim se der erro. Depois me explique como agendar no Task Scheduler.</div>
@@ -1394,62 +1478,157 @@ Planilha <code class="inline">relatorio-99taxi-[YYYY-MM].xlsx</code> com:
 <section class="day" id="d9">
   <div class="day-header">
     <span class="day-badge">📅 DIA 09</span>
-    <span class="day-time">~60 min</span>
+    <span class="day-time">~75 min · dia intenso, bom cafezinho</span>
   </div>
-  <h2><span class="emoji">🤖</span>Agente autônomo de verdade</h2>
-  <p class="day-why">Hoje seu agente ganha agenda. Ele acorda sozinho, executa e te reporta.</p>
+  <h2><span class="emoji">🔗</span>n8n — orquestrador visual que dá asas aos seus agentes</h2>
+  <p class="day-why">Até aqui você executou coisas manualmente ou via Cowork. Hoje você instala o <strong>n8n</strong>: um Power Automate moderno, visual, com IA nativa, rodando na sua máquina ou na VM do Cabana. Com n8n você agenda workflows que puxam dados, chamam Claude, e entregam resultados sem você tocar. Esse é o "missing piece" entre "usar Claude" e "ter agentes rodando sozinhos".</p>
 
   <div class="section">
-    <h3>Três caminhos de autonomia</h3>
+    <h3>Por que n8n e não SDK do Claude</h3>
+    <p>Claude tem um "Agent SDK" pra construir agentes em código Python. É potente, mas <strong>overkill pros seus primeiros casos</strong>. n8n te dá 90% da potência com 10% do esforço — visual, sem código, com centenas de integrações prontas.</p>
     <div class="cards-grid">
-      <div class="card-opt">
-        <div class="card-icon">🅰️</div>
-        <h5>Power Automate + API</h5>
-        <p>Você já sabe! Dispara num horário, chama API do Claude, recebe, manda email. Vamos evoluir.</p>
+      <div class="card-opt green">
+        <div class="card-icon">🎨</div>
+        <h5>Visual</h5>
+        <p>Arrasta blocos e conecta. Debug fica óbvio: você vê o dado passando de cada nó pro próximo.</p>
       </div>
       <div class="card-opt yellow">
-        <div class="card-icon">🅱️</div>
-        <h5>Cowork com missão</h5>
-        <p>Missão contínua no Cowork, ele executa em background. Mais simples, menos código.</p>
+        <div class="card-icon">🔓</div>
+        <h5>Open-source</h5>
+        <p>Gratuito pra rodar em qualquer máquina. Dados seus, sem lock-in, sem limite de execuções.</p>
       </div>
       <div class="card-opt orange">
-        <div class="card-icon">©️</div>
-        <h5>Claude Agent SDK</h5>
-        <p>Biblioteca que roda loop tools-reasoning-action no seu script + scheduler. Endgame.</p>
+        <div class="card-icon">🔌</div>
+        <h5>400+ integrações</h5>
+        <p>Outlook, Sheets, Power BI, Slack, Teams, HTTP genérico, SQL, SFTP, webhook — está lá.</p>
       </div>
     </div>
+    <div class="callout info"><strong>ℹ️ Sobre o Claude Agent SDK:</strong> fica no Pós-10. Se depois dos 10 dias você descobrir um caso específico onde n8n não dá conta (raro — geralmente é raciocínio complexo em loop), aí sim vale o investimento em código Python. Pros 10 dias, nem mencionamos.</div>
   </div>
 
   <div class="section">
-    <h3>Exemplo de arquitetura Caminho C</h3>
-<pre class="code" data-lang="estrutura">C:\cabana-claude\agentes\ruptura-diaria\
-├── agent.py           <span class="cmt"># loop do agente com Agent SDK</span>
-├── .env               <span class="cmt"># API key (NUNCA commitar)</span>
-├── config.json        <span class="cmt"># parâmetros do negócio</span>
-├── skills/            <span class="cmt"># mesma skill do dia 8</span>
-└── logs/              <span class="cmt"># histórico de execuções</span></pre>
-    <p>Agendamento: Windows Task Scheduler (<code class="inline">taskschd.msc</code>) → "Criar tarefa" → roda <code class="inline">python agent.py</code> toda segunda 7h.</p>
+    <h3>Power Automate vs n8n — os prós e contras reais</h3>
+    <p>Você já tem Power Automate rodando. Não precisa jogar fora. Mas entenda onde cada um brilha:</p>
+    <table class="ref">
+      <tr><th>Dimensão</th><th>Power Automate</th><th>n8n</th></tr>
+      <tr><td>Integração com Microsoft 365</td><td>⭐⭐⭐⭐⭐ nativo</td><td>⭐⭐⭐⭐ bom, precisa config</td></tr>
+      <tr><td>IA e Claude</td><td>⭐⭐⭐ via HTTP custom</td><td>⭐⭐⭐⭐⭐ nó nativo</td></tr>
+      <tr><td>Curva de aprendizado</td><td>⭐⭐⭐⭐ fácil</td><td>⭐⭐⭐ média</td></tr>
+      <tr><td>Custo em volume</td><td>⭐⭐ cara fica</td><td>⭐⭐⭐⭐⭐ gratuito (self-host)</td></tr>
+      <tr><td>Flexibilidade</td><td>⭐⭐⭐ limitada</td><td>⭐⭐⭐⭐⭐ qualquer API REST</td></tr>
+      <tr><td>Debug e logs</td><td>⭐⭐⭐ ok</td><td>⭐⭐⭐⭐⭐ execution history detalhado</td></tr>
+      <tr><td>Lógica condicional complexa</td><td>⭐⭐ complicado</td><td>⭐⭐⭐⭐ IF, switch, merge fáceis</td></tr>
+      <tr><td>Aprovação de TI corporativa</td><td>⭐⭐⭐⭐⭐ já aprovado</td><td>⭐⭐⭐ precisa defender</td></tr>
+    </table>
+    <div class="callout tip" style="margin-top: 14px;"><strong>🎯 Minha recomendação:</strong> <strong>coexistência</strong>. Mantenha Power Automate pros fluxos simples já em produção (notificações, aprovações simples, triggers Office). Use n8n pros novos workflows com IA, lógica complexa, ou integrações fora do mundo Microsoft. Não migre o que funciona — evolua onde dói.</div>
+  </div>
+
+  <div class="section">
+    <h3>Onde rodar o n8n — 4 opções</h3>
+    <table class="ref">
+      <tr><th>Opção</th><th>Custo</th><th>Quando escolher</th></tr>
+      <tr><td><strong>Docker no seu laptop</strong></td><td>Zero</td><td><strong>Comece aqui</strong>. Aprende, testa, valida casos. Só roda com PC ligado.</td></tr>
+      <tr><td><strong>VM no servidor do Cabana</strong></td><td>Zero marginal</td><td>Melhor opção pra produção. 24/7, dentro da rede, seguro. Pede pro TI uma VM Ubuntu 22.04 com 2GB RAM.</td></tr>
+      <tr><td>VPS externa (DigitalOcean, Hetzner)</td><td>R$ 30–80/mês</td><td>Se Cabana não tem servidor disponível. Acessível de qualquer lugar.</td></tr>
+      <tr><td>n8n Cloud (oficial)</td><td>US$ 24/mês</td><td>Zero infra, tudo gerenciado. Bom se você odeia manutenção de servidor.</td></tr>
+    </table>
+    <p style="margin-top: 14px;"><strong>Plano recomendado pra você:</strong> Docker local pros 10 dias → VM no Cabana nos próximos 30 dias quando tiver 2-3 workflows validados. Pula a fase VPS/Cloud.</p>
+  </div>
+
+  <div class="section">
+    <h3>Instalação em 5 minutos — Docker local</h3>
+    <p>Assumindo que você instalou Docker Desktop no Dia 01 (se não, volta lá). Abra PowerShell:</p>
+<pre class="code" data-lang="powershell"><span class="cmt"># Criar pasta pros dados do n8n (fica fora do container)</span>
+mkdir C:\n8n-data
+
+<span class="cmt"># Subir o n8n</span>
+docker run -d <span class="kw">`</span>
+  --name n8n <span class="kw">`</span>
+  -p 5678:5678 <span class="kw">`</span>
+  -v C:\n8n-data:/home/node/.n8n <span class="kw">`</span>
+  -e GENERIC_TIMEZONE=<span class="str">"America/Sao_Paulo"</span> <span class="kw">`</span>
+  -e TZ=<span class="str">"America/Sao_Paulo"</span> <span class="kw">`</span>
+  n8nio/n8n
+
+<span class="cmt"># Pronto. Abre no navegador:</span>
+<span class="cmt"># http://localhost:5678</span></pre>
+    <p>Na primeira vez ele pede pra criar conta local (email + senha — não é conta de nada externo, é só sua login local). Pronto, n8n rodando.</p>
+    <div class="callout warn" style="margin-top: 14px;"><strong>⚠️ Sobre o laptop desligado:</strong> com Docker local, n8n só roda quando seu PC está ligado e Docker ativo. Pros testes dos 10 dias é ok. Pra workflows em produção (rodar toda segunda 7h mesmo você viajando), você vai migrar pra VM do Cabana — conversa do Pós-10.</div>
+  </div>
+
+  <div class="section">
+    <h3>Anatomia de um workflow n8n</h3>
+    <p>Workflow = sequência de nós conectados. Cada nó faz uma coisa. Dados fluem de um pro outro.</p>
+    <div class="diagram"><span class="hl">[⏰ TRIGGER]</span>  →  <span class="hl2">[📥 BUSCA DADOS]</span>  →  <span class="hl3">[🤖 CLAUDE]</span>  →  <span class="hl2">[📤 SAÍDA]</span>
+
+  "Toda segunda       "Ler planilha       "Analise estes      "Manda email
+   7h executar"        do SharePoint"      dados + gere        pro Victor
+                                           relatório"          + anexo"</div>
+    <p>Os 5 tipos de nó que você vai usar 95% do tempo:</p>
+    <ul class="check-list">
+      <li><strong>Trigger</strong> — Schedule (horário fixo), Webhook (alguém chama uma URL), Email (chegou email), Watch File (arquivo novo numa pasta)</li>
+      <li><strong>Busca de dados</strong> — Microsoft Excel/OneDrive, Google Sheets, HTTP Request (qualquer API, incluindo Power BI), SQL, Read File</li>
+      <li><strong>Claude AI</strong> — "Anthropic" ou "AI Agent" node. Você configura o prompt e o que fazer com a resposta</li>
+      <li><strong>Lógica</strong> — IF (se X, então), Merge (junta dois fluxos), Set (transforma dado), Loop</li>
+      <li><strong>Saída</strong> — Send Email, Slack, Teams, Escrever em planilha, Salvar arquivo, Webhook de resposta</li>
+    </ul>
   </div>
 
   <div class="mission">
     <div class="mission-label">🎯 Missão do Dia 09</div>
-    <h4>Escolher um caminho e rodar um piloto</h4>
-    <p><strong>Recomendado:</strong> Caminho B primeiro (aprende rápido), Caminho C depois pra industrializar.</p>
+    <h4>Seu primeiro workflow: monitor de DRE semanal</h4>
+    <p>Você vai construir um workflow que toda segunda 7h puxa uma planilha de DRE do OneDrive, manda pro Claude analisar, e te devolve resumo por email. Tempo: ~45 min se for a primeira vez.</p>
+
     <ol class="steps">
-      <li>No Cowork, dê a missão continuada:
-        <div class="prompt">Missão recorrente: toda segunda, terça e quinta, às 8h de SP, execute:<br>
-        (1) verifique meu Outlook se chegou email com assunto "Exports Segunda" com 3 anexos do SAP/Symphony;<br>
-        (2) se sim, baixe, rode análise de ruptura (use a skill ruptura-estoque do meu projeto), gere o relatório;<br>
-        (3) mande email pra mim com relatório em anexo e os 3 principais takeaways no corpo;<br>
-        (4) se não chegou, me mande lembrete.<br><br>
-        Confirme antes de cada execução real. Log tudo.</div>
+      <li><strong>Gere sua API key da Anthropic.</strong> Vá em <code class="inline">console.anthropic.com</code> → API Keys → Create Key. Salva num lugar seguro (gerenciador de senha). Essa chave é dinheiro — se vazar, alguém pode torrar seus créditos.</li>
+
+      <li><strong>Abra n8n</strong> em <code class="inline">localhost:5678</code>. Clique em "New Workflow".</li>
+
+      <li><strong>Adicione o trigger Schedule.</strong> "Add trigger" → Schedule → configure: toda segunda 07:00.</li>
+
+      <li><strong>Conecte Microsoft 365.</strong> No canvas, + → Microsoft Excel 365 → "Read Workbook Range". Autorize acesso ao seu M365 na primeira vez. Configure: OneDrive → pasta → planilha DRE → aba "Resumo" → range A1:H50.</li>
+
+      <li><strong>Adicione o nó do Claude.</strong> + → Anthropic → "Message". Configure:
+<pre class="code" data-lang="n8n-anthropic">Model: claude-sonnet-4 (ou claude-opus-4 se quiser mais potência)
+System prompt:
+  Você é o assistente do CFO do Cabana Burger. Analisa DRE
+  com olho de controladoria. Números sempre em BRL, linguagem
+  executiva, máximo 250 palavras.
+
+User prompt:
+  Analise o DRE abaixo (dados em JSON vindos do Excel):
+  {{ $json }}
+
+  Entregue: (1) principais variações mês a mês, (2) 3 pontos
+  de atenção pro comitê, (3) tendência geral da margem.</pre>
       </li>
-      <li>Configure envio automático dos exports SAP/Symphony pro seu email nos dias combinados.</li>
-      <li>Rode 1 semana em "confirma antes". Se rodar bem, libere pra automático.</li>
-      <li>Adicione um segundo agente quando esse estiver estável. Sugestão: <em>monitor de DRE diário</em>.</li>
+
+      <li><strong>Adicione o nó de envio.</strong> + → Microsoft Outlook → Send Email. Configure pra mandar pro seu próprio email, com subject "📊 Monitor DRE Semanal - {{$now.format('DD/MM')}}" e body com a resposta do Claude.</li>
+
+      <li><strong>Teste.</strong> Clica "Execute Workflow". Vai rodar uma vez, você vê o dado fluindo por cada nó. Se der erro, o nó fica vermelho com mensagem clara.</li>
+
+      <li><strong>Ative.</strong> Toggle "Active" no canto superior. Agora ele roda toda segunda 7h sem você.</li>
+
+      <li><strong>Salve.</strong> Ctrl+S, nome "monitor-dre-semanal". Ele fica listado em Workflows.</li>
+    </ol>
+
+    <div class="callout tip" style="margin-top: 14px;"><strong>💡 Segunda vitória rápida:</strong> duplica esse workflow e adapta pro agente de ruptura do Dia 08. Em vez de você rodar manualmente, ele roda toda segunda-feira automaticamente. Meia hora de trabalho.</div>
+  </div>
+
+  <div class="section">
+    <h3>Padrões de workflow que você vai reusar</h3>
+    <p>Memoriza esses 4 padrões — são 80% dos seus casos:</p>
+    <ol class="steps">
+      <li><strong>📊 Monitor agendado:</strong> Schedule → Busca dado → Claude analisa → Email. (Exemplo: DRE semanal, ruptura diária, fluxo de caixa.)</li>
+      <li><strong>📧 Triagem de email:</strong> Email trigger → Claude classifica → IF urgente: Teams; IF importante: tag na pasta; senão: nada. (Reduz 40% do tempo de caixa de entrada.)</li>
+      <li><strong>📝 Aprovação humana:</strong> Schedule → Claude gera rascunho → Email com botão "Aprovar/Editar" → se aprovado: envia; se não: espera. (Pra coisas sensíveis onde você quer revisar.)</li>
+      <li><strong>🔄 Sincronizador:</strong> Watch File → Claude extrai/valida → Escreve em sistema B. (Ex: relatório chega do BI em OneDrive → Claude transforma → vai pro Sheets compartilhado com time.)</li>
     </ol>
   </div>
+
+  <div class="callout warn"><strong>⚠️ Custo da API:</strong> n8n chamando Claude em schedule é barato, mas não é grátis. Um workflow rodando 1x por dia com Sonnet-4 analisando 5000 tokens custa uns R$ 0,50/mês. Dez workflows = R$ 5/mês. Configure <strong>limite de gasto</strong> no Anthropic Console (Settings → Limits) pra não passar do orçamento. Esse é o tipo de coisa que uma vez esquecida vira surpresa.</div>
 </section>
+
 
 <!-- DIA 10 -->
 <section class="day" id="d10">
@@ -1471,11 +1650,14 @@ Planilha <code class="inline">relatorio-99taxi-[YYYY-MM].xlsx</code> com:
     <h3>Recursos que valem voltar</h3>
     <table class="ref">
       <tr><th>Recurso</th><th>Quando</th></tr>
-      <tr><td><code>docs.claude.com</code></td><td>Documentação oficial. Toda dúvida técnica.</td></tr>
-      <tr><td><code>claude.com/claude-code</code></td><td>Changelog e features novas.</td></tr>
+      <tr><td><code>docs.claude.com</code></td><td>Documentação oficial Claude. Toda dúvida técnica.</td></tr>
+      <tr><td><code>docs.n8n.io</code></td><td>Documentação n8n. Exemplos de workflow reais.</td></tr>
+      <tr><td><code>console.anthropic.com</code></td><td>Dashboard da API: custos, limites, chaves.</td></tr>
+      <tr><td><code>claude.com/claude-code</code></td><td>Changelog e features novas do Claude Code.</td></tr>
       <tr><td><code>anthropics/claude-code</code> no GitHub</td><td>Issues, exemplos, troubleshooting real.</td></tr>
+      <tr><td><code>n8n-io/n8n</code> no GitHub</td><td>Workflows prontos da comunidade (template gallery).</td></tr>
       <tr><td><code>/doctor</code></td><td>Dentro do Claude Code quando algo quebra.</td></tr>
-      <tr><td>r/ClaudeAI</td><td>Padrões e receitas de quem já sofreu.</td></tr>
+      <tr><td>r/ClaudeAI e r/n8n</td><td>Padrões e receitas de quem já sofreu.</td></tr>
     </table>
   </div>
 
@@ -1486,8 +1668,8 @@ Planilha <code class="inline">relatorio-99taxi-[YYYY-MM].xlsx</code> com:
       <li>Abra Claude.ai. Prompt:
         <div class="prompt">Com base no que sabe de mim (CFO Cabana Burger + Jurídico + TI + Supply Chain + Fábrica, stack SAP B1 + Symphony + Office 365), monte meu plano de 90 dias de automações com Claude.<br><br>
         Mês 1: 3 automações de quick win (cada uma economizando 1h+ por semana).<br>
-        Mês 2: 2 agentes autônomos rodando em schedule.<br>
-        Mês 3: 1 projeto grande — MCP custom pra SAP ou Symphony.<br><br>
+        Mês 2: 2 agentes autônomos rodando em schedule via n8n.<br>
+        Mês 3: 1 projeto de amadurecimento — migrar n8n pra VM do Cabana, ou integrar Power BI via API, ou subir biblioteca de skills pro time.<br><br>
         Pra cada item: descrição, ROI em horas economizadas, complexidade (1-5), dependências, e primeiro passo.</div>
       </li>
       <li>Salve como <code class="inline">cabana-claude/ROADMAP.md</code>.</li>
@@ -1543,7 +1725,7 @@ Planilha <code class="inline">relatorio-99taxi-[YYYY-MM].xlsx</code> com:
 │   └── pessoal/
 ├── 20-projetos/           <span class="hl2"># iniciativas com começo, meio e fim</span>
 │   ├── nova-unidade-2025/
-│   └── mcp-sap-custom/
+│   └── bi-integracao-n8n/
 ├── 30-recursos/           <span class="hl2"># referência: glossário, templates, playbooks</span>
 │   ├── glossario-cabana.md
 │   ├── templates/
@@ -1692,13 +1874,27 @@ Trabalho em PT-BR. Valores em BRL. Datas DD/MM/AAAA.
   </div>
 
   <div class="section">
-    <h3>Claude Agent SDK</h3>
-    <p>O SDK é o que te deixa construir agentes como <strong>código de produção</strong>. Tools customizadas, hooks, limites de iteração, políticas de aprovação. Pro Cabana, é o caminho pra um agente que integra SAP B1 + Symphony + Outlook em loop próprio.</p>
+    <h3>🔧 Claude Agent SDK (quando os 4 jeitos do Dia 09 não bastarem)</h3>
+    <p>Nos 10 dias você aprendeu que Cowork + n8n + Claude Code resolvem 90%+ dos casos reais. O Agent SDK entra quando você encontra os 10% restantes: raciocínio complexo em loop, agentes que precisam escolher qual ferramenta usar dinamicamente, orquestrações de múltiplas etapas com branches condicionais sofisticados, ou quando você precisa de custom tools muito específicas.</p>
+    <p>Sinais de que vale investir no SDK:</p>
+    <ul class="check-list">
+      <li>Seu workflow n8n está ficando macarrônico com 30+ nós e condicionais aninhados</li>
+      <li>Você precisa que o agente decida dinamicamente entre 5+ ações possíveis</li>
+      <li>Volume alto e recorrente (100+ execuções/dia) onde cada centavo economizado importa</li>
+      <li>Caso específico que exige fine-grained control de aprovações, hooks, limites</li>
+    </ul>
+    <p>Se nenhum desses se aplica depois de 3-6 meses usando n8n, provavelmente você nunca vai precisar do SDK — e tudo bem.</p>
   </div>
 
   <div class="section">
-    <h3>Sub-agentes e orquestração</h3>
-    <p>Claude Code suporta sub-agentes. Um "agente coordenador" aciona "sub-agente jurídico" e "sub-agente financeiro", consolida e entrega. Pro Cabana: agente de <em>due diligence</em> de aquisição de unidade que faz tudo sozinho.</p>
+    <h3>🔌 MCP custom (construir ponte direta pra SAP B1 / Symphony)</h3>
+    <p>Construir servidor MCP que expõe operações do SAP B1 ou Symphony em linguagem natural é o endgame de integração. Mas é projeto de dev — 2+ semanas com desenvolvedor, manutenção contínua, custo real.</p>
+    <p>Vale a pena <strong>só se</strong>: (a) você já esgotou os ganhos via BI/exports, (b) tem uso recorrente e alto valor que não pode esperar update semanal do BI, (c) seu time de TI comprou o projeto e vai cuidar de manutenção. Se alguma dessas não tem, continue com o fluxo "SAP → BI → Claude via conector" do Dia 07.</p>
+  </div>
+
+  <div class="section">
+    <h3>🎭 Sub-agentes e orquestração avançada</h3>
+    <p>Claude Code suporta sub-agentes. Um "agente coordenador" aciona "sub-agente jurídico" e "sub-agente financeiro", consolida e entrega. Pro Cabana: agente de <em>due diligence</em> de aquisição de unidade que faz tudo sozinho. Pré-requisito: ter os agentes individuais funcionando bem primeiro.</p>
   </div>
 
   <div class="section">
@@ -1761,20 +1957,24 @@ Trabalho em PT-BR. Valores em BRL. Datas DD/MM/AAAA.
   <div class="section">
     <h3>📍 Ordem sugerida de aprofundamento</h3>
     <div class="diagram"><span class="hl">🔴 PRIORIDADE ALTA (primeiros 60 dias)</span>
-  1. Segurança, LGPD e guardrails
-  2. Prompt engineering avançado (XML + caching)
-  3. Evals para agentes já rodando
-  4. Custos e observabilidade
+  1. Migrar n8n pro servidor do Cabana (produção 24/7)
+  2. Segurança, LGPD e guardrails dos seus agentes
+  3. Evals pra agentes com impacto financeiro
+  4. Custos e observabilidade na Anthropic Console
+  5. Prompt engineering avançado (XML + caching)
 
 <span class="hl2">🟡 PRIORIDADE MÉDIA (meses 3-6)</span>
-  5. Claude Agent SDK pros agentes críticos
-  6. Sub-agentes pra processos complexos
+  6. Biblioteca de skills compartilhada com o time
   7. RAG pra base jurídica e operacional
+  8. Visão pra OCR de contratos/NFs em volume
+  9. Integração com Power BI via API (se aplicável)
 
-<span class="hl3">🟢 QUANDO FIZER SENTIDO</span>
-  8. Visão pra OCR de contratos/NFs
-  9. Claudeception pra dashboards internos
-  10. Canais adicionais (Chrome, PowerPoint)</div>
+<span class="hl3">🟢 QUANDO/SE FIZER SENTIDO</span>
+  10. Claude Agent SDK (só se n8n "ficar pequeno")
+  11. Sub-agentes pra processos complexos
+  12. MCP custom pra SAP B1 / Symphony
+  13. Claudeception pra dashboards internos
+  14. Canais adicionais (Chrome, PowerPoint)</div>
   </div>
 
   <div class="callout warn"><strong>⚠️ Verdade dura:</strong> a plataforma vai mudar muito nos próximos 12 meses. O que te torna mestre não é ter decorado tudo — é ter o hábito de testar rápido, falhar barato, e manter uma biblioteca de skills/agentes viva. Quem construiu 10 automações imperfeitas aprende mais que quem estudou 100h sem rodar nada.</div>
@@ -1783,9 +1983,9 @@ Trabalho em PT-BR. Valores em BRL. Datas DD/MM/AAAA.
     <div class="mission-label">🏆 Sinal de que você chegou lá</div>
     <h4>Você "dominou o Claude" quando...</h4>
     <ul class="check-list" style="margin-top: 14px;">
-      <li>Escolhe Code vs Cowork vs API sem pensar, baseado no caso</li>
+      <li>Escolhe Claude.ai vs Code vs Cowork vs n8n sem pensar, baseado no caso</li>
       <li>Tem pelo menos 5 skills suas sendo usadas pelo time</li>
-      <li>Tem 2+ agentes rodando sozinhos com evals passando</li>
+      <li>Tem 2+ agentes rodando sozinhos via n8n com evals passando</li>
       <li>Consegue explicar pra outro executivo onde NÃO usar IA</li>
       <li>Mede custo e ROI das suas automações mensalmente</li>
       <li>Quando sai feature nova, testa em 48h e decide manter ou não</li>
