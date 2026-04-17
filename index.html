@@ -172,6 +172,12 @@ nav.days::-webkit-scrollbar { display: none; }
 .day-pill.security:hover { background: var(--green-soft); }
 .day-pill.bonus { border-color: var(--purple); color: var(--purple); }
 .day-pill.bonus:hover { background: var(--purple-soft); }
+.day-pill.brain { border-color: var(--blue); color: var(--blue); }
+.day-pill.brain:hover { background: var(--blue-soft); }
+.day-badge.brain { background: var(--blue); }
+.mission.brain { border-color: var(--blue); }
+.mission.brain::before { background: linear-gradient(90deg, var(--blue), var(--purple)); }
+.mission.brain .mission-label { background: var(--blue-soft); color: var(--blue); }
 
 /* ═══════════ MAIN ═══════════ */
 main {
@@ -629,6 +635,7 @@ footer p { font-size: 13px; color: var(--ink-dim); font-weight: 600; }
   <a href="#d8" class="day-pill">📦 08 · Supply</a>
   <a href="#d9" class="day-pill">🤖 09 · Autônomo</a>
   <a href="#d10" class="day-pill">♻️ 10 · Contínuo</a>
+  <a href="#d11" class="day-pill brain">🧠 11 · Second Brain</a>
   <a href="#bonus" class="day-pill bonus">⭐ Pós-10</a>
 </nav>
 
@@ -1302,6 +1309,188 @@ consolidado de unidades.
       <li>🎉 Comemore. Você saiu de "usuário avançado de chat" pra "operador de agentes autônomos" em 10 dias.</li>
     </ol>
   </div>
+</section>
+
+<!-- DIA 11 · SECOND BRAIN -->
+<section class="day" id="d11">
+  <div class="day-header">
+    <span class="day-badge brain">🧠 DIA 11 · SECOND BRAIN</span>
+    <span class="day-time">~90 min · fundação de anos</span>
+  </div>
+  <h2><span class="emoji">🧠</span>Obsidian + Claude: seu cérebro externo</h2>
+  <p class="day-why">Até aqui você construiu ferramentas. Hoje você constrói o <strong>lugar onde a inteligência acumula</strong>. Karpathy popularizou a ideia: um repo de Markdown linkado vira seu cérebro externo — decisões, aprendizados, playbooks, rascunhos. E Claude Code lê Markdown nativamente. Casamento perfeito: você escreve uma vez; Claude sintetiza pra sempre.</p>
+
+  <div class="section">
+    <h3>Por que Obsidian e não Notion/OneNote</h3>
+    <div class="cards-grid">
+      <div class="card-opt">
+        <div class="card-icon">📁</div>
+        <h5>Arquivos locais</h5>
+        <p>Só <code class="inline">.md</code> na sua pasta. Sem lock-in. Claude Code lê direto — zero API, zero export.</p>
+      </div>
+      <div class="card-opt yellow">
+        <div class="card-icon">🔗</div>
+        <h5>Backlinks nativos</h5>
+        <p>Digite <code class="inline">[[nome-da-nota]]</code> e vira link. Grafo de conhecimento emerge sozinho.</p>
+      </div>
+      <div class="card-opt green">
+        <div class="card-icon">🔐</div>
+        <h5>Seu controle</h5>
+        <p>Git pra versão, Obsidian Sync (ou iCloud) pra mobile. Dados nunca saem da sua máquina sem você querer.</p>
+      </div>
+    </div>
+    <div class="callout info"><strong>💡 Chave do modelo Karpathy:</strong> notas atômicas (uma ideia por arquivo), linkadas entre si, com tags simples. Nada de hierarquia profunda — o grafo se organiza pelos links, não pelas pastas. Você escreve do jeito que pensa, não do jeito que arquiva.</p></div>
+  </div>
+
+  <div class="section">
+    <h3>A arquitetura que vou te propor</h3>
+    <p>Duas pastas na raiz do PC, conversando via Git:</p>
+    <div class="diagram"><span class="hl">C:\cabana-second-brain\</span>   <span class="hl2"># vault do Obsidian (onde você PENSA)</span>
+│
+├── 00-inbox/              <span class="hl2"># captura rápida, triagem depois</span>
+├── 10-areas/              <span class="hl2"># temas permanentes do seu papel</span>
+│   ├── financeiro/
+│   ├── juridico/
+│   ├── supply/
+│   ├── ti/
+│   ├── fabrica/
+│   └── pessoal/
+├── 20-projetos/           <span class="hl2"># iniciativas com começo, meio e fim</span>
+│   ├── aquisicao-osasco/
+│   └── mcp-sap-custom/
+├── 30-recursos/           <span class="hl2"># referência: glossário, templates, playbooks</span>
+│   ├── glossario-cabana.md
+│   ├── templates/
+│   └── playbooks/
+├── 40-diario/             <span class="hl2"># notas diárias (daily notes)</span>
+└── CLAUDE.md              <span class="hl2"># briefing pro Claude navegar o vault</span>
+
+<span class="hl">C:\cabana-claude\</span>            <span class="hl3"># labs de execução (onde você AGE)</span></div>
+    <p style="margin-top: 14px;">A regra é: <strong>second-brain é onde você pensa; cabana-claude é onde você executa</strong>. Claude Code pode abrir os dois, cruzar insights, e escrever resultados de volta no vault.</p>
+  </div>
+
+  <div class="section">
+    <h3>Taxonomia de tags (estilo Karpathy — rasa e funcional)</h3>
+    <p>Em vez de sub-pastas profundas, use tags inline (<code class="inline">#tag</code>) dentro das notas. Obsidian indexa tudo. Sugestão pro seu perfil:</p>
+    <div class="chips">
+      <span class="chip">#decisao</span>
+      <span class="chip">#aprendizado</span>
+      <span class="chip">#pendente</span>
+      <span class="chip">#review</span>
+      <span class="chip">#reuniao</span>
+      <span class="chip">#contrato</span>
+      <span class="chip">#cabana</span>
+      <span class="chip">#bortoleto</span>
+      <span class="chip">#pessoal</span>
+      <span class="chip">#ideia</span>
+    </div>
+    <p style="margin-top: 14px;">Adicione ao escrever, nunca preventivamente. Uma nota pode ter 1 ou 5 tags — o que fizer sentido no momento.</p>
+  </div>
+
+  <div class="section">
+    <h3>O pulo do gato: CLAUDE.md do vault</h3>
+    <p>Esse arquivo é o que transforma Obsidian em "second brain com copiloto". Ensina o Claude a navegar suas notas, respeitar sua convenção, e propor conexões entre notas esparsas.</p>
+<pre class="code" data-lang="CLAUDE.md"><span class="cmt"># Second Brain — Victor / Cabana + Bortoleto</span>
+
+<span class="kw">## Quem sou</span>
+CFO Cabana Burger + Jurídico + TI + Supply + Fábrica.
+Também atuo no Grupo Bortoleto (Havaianas).
+Trabalho em PT-BR. Valores em BRL. Datas DD/MM/AAAA.
+
+<span class="kw">## Estrutura do vault</span>
+- 00-inbox: captura rápida. Triagem semanal (sexta 15h).
+- 10-areas: temas permanentes. Notas atômicas.
+- 20-projetos: iniciativas com prazo. Fecho ao encerrar.
+- 30-recursos: referência viva (glossário, templates).
+- 40-diario: daily notes (uma por dia útil).
+
+<span class="kw">## Convenções de nota</span>
+- Nome em kebab-case: analise-osasco-jun2025.md
+- Primeiro H1 = título humano.
+- Linka liberalmente: [[nome-nota]].
+- Tags inline (#decisao, #aprendizado, #pendente).
+- Datas no formato YYYY-MM-DD pra ordenação.
+
+<span class="kw">## Quando eu pedir ajuda, você pode</span>
+- Buscar por tag ou palavra-chave no vault inteiro.
+- Sugerir backlinks entre notas que citam os mesmos conceitos.
+- Sintetizar várias notas em resumo executivo.
+- Criar nota nova seguindo meus templates em 30-recursos/templates/.
+- Atualizar minha daily note com resumo do que eu decidi hoje.
+
+<span class="kw">## Regras</span>
+- NUNCA delete nota sem me avisar.
+- Ao criar nota em 10-areas, sugira tags e backlinks pra
+  notas existentes sobre tema parecido.
+- Quando eu colar transcrição de reunião em 00-inbox,
+  extraia decisões (#decisao), pendências (#pendente),
+  e aprendizados (#aprendizado), e sugira onde arquivar.
+- Respeite confidencialidade: se o conteúdo menciona
+  funcionário por nome ou CPF, me lembre de anonimizar
+  antes de levar pra fora do vault.</pre>
+  </div>
+
+  <div class="section">
+    <h3>3 workflows que você usa já na primeira semana</h3>
+
+    <p><strong>🎙️ Workflow 1 — Transcrição de reunião → insights arquivados</strong></p>
+    <p>Depois de cada reunião importante, cole a transcrição em <code class="inline">00-inbox/YYYY-MM-DD-reuniao-X.md</code> e rode:</p>
+    <div class="prompt">Leia a nota que acabei de colar em 00-inbox. Extraia:<br>
+    (1) 3-5 decisões tomadas → marque com #decisao;<br>
+    (2) pendências com responsável e prazo → marque #pendente;<br>
+    (3) aprendizados / insights novos → marque #aprendizado.<br><br>
+    Depois sugira em qual pasta de 10-areas arquivar, e quais notas existentes mereceriam backlink. Reescreva a nota em formato estruturado e mova quando eu confirmar.</div>
+
+    <p style="margin-top: 18px;"><strong>📝 Workflow 2 — Daily note com síntese do dia</strong></p>
+    <p>Toda noite (ou toda manhã, puxando o dia anterior):</p>
+    <div class="prompt">Crie ou atualize minha daily note de hoje em 40-diario/YYYY-MM-DD.md. Leia minhas notas modificadas nas últimas 24h em todas as pastas. Gere um bloco "O que aprendi/decidi hoje" linkando pras notas de origem com [[wikilinks]]. No final, liste as 3 pendências mais antigas em #pendente que ainda não fechei.</div>
+
+    <p style="margin-top: 18px;"><strong>🔍 Workflow 3 — Busca semântica + síntese</strong></p>
+    <p>Isso é ouro puro. Quando você precisa lembrar "o que eu já pensei sobre X":</p>
+    <div class="prompt">Busque no vault inteiro tudo que se conecta a "aquisição de franquia Havaianas". Me traga lista de notas relevantes, backlinks entre elas, e um resumo executivo em 200 palavras do meu pensamento atual sobre o tema. Destaque contradições ou decisões pendentes que eu não resolvi ainda.</div>
+  </div>
+
+  <div class="section">
+    <h3>Integração com o que você já tem</h3>
+    <table class="ref">
+      <tr><th>Artefato atual</th><th>Vai pra onde no vault</th></tr>
+      <tr><td>Análise de DRE do Dia 04</td><td><code>10-areas/financeiro/</code> com tag <code>#review</code>. Claude Code escreve direto de <code>01-financeiro/</code> pra lá.</td></tr>
+      <tr><td>Valuation Osasco</td><td><code>20-projetos/aquisicao-osasco/</code> — vira hub com backlinks pros documentos e decisões.</td></tr>
+      <tr><td>Skills de <code>.claude/skills/</code></td><td>Copiar README em <code>30-recursos/playbooks/</code> — pra você relembrar quais skills existem.</td></tr>
+      <tr><td>Contratos do Dia 04 Jurídico</td><td><code>10-areas/juridico/</code> com tag <code>#contrato</code>. Notas de análise, não os PDFs.</td></tr>
+      <tr><td>Roadmap 90 dias do Dia 10</td><td><code>20-projetos/roadmap-q3.md</code> com tags de cada iniciativa.</td></tr>
+    </table>
+  </div>
+
+  <div class="section">
+    <h3>Sincronizar com mobile e fazer backup</h3>
+    <ol class="steps">
+      <li><strong>Git privado pro versionamento.</strong> Crie repo privado no GitHub <code class="inline">cabana-second-brain</code>. Commit diário (ou peça pro Claude fazer ao final de cada sessão). Isso te dá histórico e rollback.</li>
+      <li><strong>Mobile: Obsidian Sync (pago, R$ 40/mês) ou iCloud Drive.</strong> Sync oficial é criptografia ponta a ponta; iCloud é simples mas menos seguro. Pro seu perfil recomendo Sync oficial.</li>
+      <li><strong>NÃO sincronize pelo OneDrive empresarial.</strong> Notas pessoais e estratégicas não devem ir pra infra da empresa. Use conta pessoal sempre.</li>
+    </ol>
+  </div>
+
+  <div class="mission brain">
+    <div class="mission-label">🎯 Missão do Dia 11</div>
+    <h4>Construir o vault do zero em 90 min</h4>
+    <ol class="steps">
+      <li><strong>Instalar Obsidian.</strong> <code class="inline">obsidian.md</code> → download Windows → instalar. Gratuito pra uso pessoal.</li>
+      <li><strong>Criar o vault.</strong> Abra Obsidian → "Create new vault" → nome <code class="inline">cabana-second-brain</code> → local <code class="inline">C:\cabana-second-brain</code>.</li>
+      <li><strong>Criar estrutura de pastas.</strong> No painel lateral, crie: <code class="inline">00-inbox</code>, <code class="inline">10-areas</code> (com subpastas financeiro/juridico/supply/ti/fabrica/pessoal), <code class="inline">20-projetos</code>, <code class="inline">30-recursos</code>, <code class="inline">40-diario</code>.</li>
+      <li><strong>Criar o CLAUDE.md.</strong> Na raiz do vault, novo arquivo <code class="inline">CLAUDE.md</code>. Cole o modelo acima e ajuste com suas especificidades.</li>
+      <li><strong>Abrir o vault no Claude Code.</strong> PowerShell → <code class="inline">cd C:\cabana-second-brain</code> → <code class="inline">claude</code>. Digite:
+        <div class="prompt">Leia o CLAUDE.md. Confirme que entendeu a estrutura e as convenções. Depois crie 3 notas iniciais em 30-recursos/: (1) glossario-cabana.md com CMV, DRE, CMO, OPEX, EBITDA, lead time, giro, ponto de pedido; (2) templates/reuniao.md com estrutura padrão de minuta de reunião; (3) templates/analise-contrato.md com os 7 pontos que uso. Use markdown limpo, com frontmatter YAML quando fizer sentido.</div>
+      </li>
+      <li><strong>Criar sua primeira nota real.</strong> Em <code class="inline">10-areas/financeiro/</code>, crie <code class="inline">princípios-gestao-financeira.md</code> com 5-10 princípios seus de CFO. Use #aprendizado nas tags. Esse é o primeiro tijolo do segundo cérebro.</li>
+      <li><strong>Linkar.</strong> Volte no Obsidian, abra a nota, e tente linkar pra <code class="inline">[[glossario-cabana]]</code>. Veja como aparece no painel de "Backlinks". Esse é o momento "aha" do Obsidian.</li>
+      <li><strong>Commit inicial.</strong> No Claude Code: <em>"inicialize um repositório Git nessa pasta, crie .gitignore pra arquivos temporários do Obsidian (.obsidian/workspace.json e similares), e faça primeiro commit."</em> Depois conecte ao GitHub privado.</li>
+    </ol>
+  </div>
+
+  <div class="callout tip"><strong>📚 Estudo recomendado (30 min, pós-missão):</strong> leia o post original do Karpathy sobre seu "second brain" e veja a comunidade <em>obsidian-md</em> no Reddit. Não copie sistemas alheios — use como inspiração pra testar convenções. O seu vault vai parecer caótico nas 2 primeiras semanas, e isso é normal: depois de 30-40 notas, os padrões que <em>você</em> precisa emergem sozinhos.</div>
+
+  <div class="callout warn"><strong>⚠️ Armadilha clássica:</strong> não gaste 2 semanas "montando o sistema perfeito" antes de escrever uma nota. O vault se forma pelo uso, não pelo design. Regra: depois dessa missão, não mexa mais na estrutura por 30 dias. Só escreva. Aí sim você vê o que precisa ajustar.</div>
 </section>
 
 <!-- BÔNUS -->
