@@ -950,7 +950,7 @@ Ele pede permissão pra executar. Aceite.</li>
   <div class="mission bonus">
     <div class="mission-label">⚖️ Bônus Jurídico · Dia 04</div>
     <h4>Análise de contrato em minutos</h4>
-    <p>Enquanto estiver afiado, pegue um contrato real (fornecedor, locação, franquia). Copie pra <code class="inline">C:\cabana-claude\04-juridico</code>.</p>
+    <p>Enquanto estiver afiado, pegue um contrato real (fornecedor, locação, prestação de serviços). Copie pra <code class="inline">C:\cabana-claude\04-juridico</code>.</p>
     <ol class="steps">
       <li>Configure o <code class="inline">CLAUDE.md</code> dessa pasta:
         <div class="prompt">Nesta pasta trabalho com contratos do Cabana Burger. Sou responsável pelo Jurídico (não sou advogado; trabalho com escritório externo). Padrões: jurisdição SP, lei brasileira, contratos em PT-BR. Sempre que analisar contrato: identifique (1) partes e objeto, (2) prazo e renovação, (3) valor e reajuste, (4) cláusulas de rescisão e multa, (5) foro, (6) cláusulas atípicas, (7) riscos ocultos. Nunca me dê conselho jurídico definitivo — sempre recomende validação com advogado.</div>
@@ -960,6 +960,28 @@ Ele pede permissão pra executar. Aceite.</li>
       </li>
       <li>Repita com 2 ou 3 contratos. Vai ganhar um olho mais rápido pra ler contratos.</li>
     </ol>
+  </div>
+
+  <div class="mission bonus">
+    <div class="mission-label">💼 Bônus RH · Dia 04</div>
+    <h4>CLT vs PJ — decisão de contratação em números</h4>
+    <p>Caso clássico que chega pra CFO: o gestor quer contratar alguém e pergunta "faz diferença CLT ou PJ?" A diferença é grande — e Claude te ajuda a comparar os dois cenários lado a lado em minutos, não em tarde inteira.</p>
+    <ol class="steps">
+      <li>Ainda em <code class="inline">01-financeiro</code>, crie <code class="inline">.claude\commands\clt-vs-pj.md</code> com o prompt modelo:
+        <div class="prompt">Objetivo: comparar custo total de contratação CLT vs PJ pro Cabana, pra um cargo e salário que eu vou te passar.<br><br>
+        Me pergunte (se eu não informar): (1) salário bruto ou valor líquido desejado pelo profissional, (2) cargo e se entra em regime de insalubridade/periculosidade, (3) benefícios que ofereceremos em CLT (VR, VA, plano saúde, vale-transporte), (4) se o PJ emitirá NF como Simples Nacional, Lucro Presumido, ou PJ individual (MEI), (5) tempo esperado de contrato.<br><br>
+        Calcule e apresente em planilha <code class="inline">comparacao-clt-pj.xlsx</code>:<br>
+        • <strong>Aba 1 "CLT"</strong>: salário + INSS patronal + FGTS + 13º + férias+1/3 + provisão rescisão + benefícios = custo total mensal e anual pro Cabana.<br>
+        • <strong>Aba 2 "PJ"</strong>: valor da NF + impostos do PJ estimados (tabela do Simples ou presumido) + benefícios que o contratante continua oferecendo = custo total mensal e anual pro Cabana, e líquido mensal pro profissional.<br>
+        • <strong>Aba 3 "Comparativo"</strong>: tabela lado a lado com custo pro Cabana, líquido pro profissional, e delta.<br>
+        • <strong>Aba 4 "Riscos e considerações"</strong>: texto curto sobre (a) risco de caracterização de vínculo, (b) quem arca com férias/afastamento no PJ, (c) quando PJ faz sentido legal (atividade especializada, autonomia real, sem subordinação), (d) quando é temerário.<br><br>
+        Sempre use alíquotas atualizadas. Se não tiver certeza, me avise pra confirmar com contador.</div>
+      </li>
+      <li>Rode uma simulação real — pegue um caso que esteja na sua mesa (ou invente: "quero contratar analista financeiro pleno, R$ 9.000 de salário bruto CLT equivalente"). Comande: <code class="inline">/clt-vs-pj</code>.</li>
+      <li>Peça variações: "e se for R$ 15.000?", "e se o PJ fatura como MEI?", "e se não oferecermos plano de saúde em CLT?".</li>
+      <li>Salve o entregável em <code class="inline">01-financeiro/simulacoes/clt-vs-pj-[cargo]-[data].xlsx</code>. Se virar rotina, promova pra skill no Dia 05.</li>
+    </ol>
+    <div class="callout warn" style="margin-top: 14px;"><strong>⚠️ Limite:</strong> Claude calcula bem, mas NÃO substitui contador/advogado trabalhista. Use como análise preliminar — decisões de contratação de PJ precisam de parecer formal pra não virar passivo trabalhista.</div>
   </div>
 </section>
 
@@ -1019,6 +1041,7 @@ consolidado de unidades.
       <span class="chip">🏦 conciliação bancária</span>
       <span class="chip">📦 ruptura de estoque</span>
       <span class="chip">🎯 ponto de pedido</span>
+      <span class="chip">🚕 controle de 99 táxi corporativo</span>
     </div>
     <ol class="steps">
       <li>Em <code class="inline">C:\cabana-claude\01-financeiro</code>, crie <code class="inline">.claude\skills\minha-primeira-skill\</code></li>
@@ -1027,6 +1050,67 @@ consolidado de unidades.
       </li>
       <li>Teste: limpe o contexto (<code class="inline">/clear</code>) e peça pra fazer a tarefa. Ele deve detectar e usar a skill.</li>
     </ol>
+  </div>
+
+  <div class="mission bonus">
+    <div class="mission-label">🚕 Caso completo · Dia 05</div>
+    <h4>Skill de controle de 99 Táxi corporativo</h4>
+    <p>Exemplo concreto de skill que roda todo mês: você exporta o extrato do 99 Empresas, Claude categoriza, cruza com colaboradores/áreas, detecta anomalias e gera relatório pronto pro reembolso/contabilidade.</p>
+
+    <ol class="steps">
+      <li>Baixe o extrato CSV do 99 Empresas do mês (corridas de todos os colaboradores).<br>Salve em <code class="inline">01-financeiro\99taxi\extrato-[YYYY-MM].csv</code>.</li>
+
+      <li>Crie a skill em <code class="inline">.claude\skills\controle-99taxi\SKILL.md</code>:
+<pre class="code" data-lang="SKILL.md"><span class="cmt">---
+name: controle-99taxi
+description: Use quando o usuário pedir controle, análise, relatório
+  ou fechamento do 99 Táxi corporativo do Cabana. Processa o CSV
+  exportado do 99 Empresas e gera relatório executivo mensal.
+---</span>
+
+<span class="kw">## Entrada</span>
+CSV do 99 Empresas com colunas típicas: data, colaborador,
+origem, destino, valor, forma de pagamento.
+
+<span class="kw">## Passo a passo</span>
+1. Leia o CSV, confirme colunas, detecte período.
+2. Limpe: remova duplicatas, corrija colaboradores escritos
+   de forma inconsistente (pergunte se dúvida).
+3. Categorize corrida por propósito quando possível:
+   - Matriz ↔ unidades Cabana → "Operacional"
+   - Aeroporto → "Viagem"
+   - Entre 19h-6h → "Fora do expediente" (flag)
+   - Fim de semana → flag pra revisão
+4. Agrupe por colaborador e por propósito.
+5. Detecte anomalias:
+   - Corridas acima de R$ X (pergunte o teto)
+   - Colaboradores com gasto 2x acima da mediana
+   - Mesma rota repetida mais de Y vezes por semana
+6. Gere relatório.
+
+<span class="kw">## Saída</span>
+Planilha <code class="inline">relatorio-99taxi-[YYYY-MM].xlsx</code> com:
+- "Resumo" — total mês, top 10 colaboradores, média por corrida
+- "Por colaborador" — detalhe individual
+- "Anomalias" — o que merece revisão do RH/financeiro
+- "Por categoria" — operacional vs viagem vs fora expediente
+
+<span class="kw">## Nunca</span>
+- Não identifique colaborador por CPF em relatório final
+- Não assuma propósito de corrida — flag pra revisão humana
+- Não aprove reembolso, apenas sugira classificação</pre>
+      </li>
+
+      <li>Teste a skill:
+        <div class="prompt">Rode a skill controle-99taxi no arquivo extrato-2025-03.csv. Me pergunte o que precisar (teto de valor, regras do Cabana sobre horário). Gere o relatório e me avise os 3 pontos que mais merecem atenção.</div>
+      </li>
+
+      <li>Próximo mês: você só joga o CSV na pasta e pede <em>"roda controle 99"</em>. Claude puxa a skill e entrega. Essa é a mágica.</li>
+
+      <li><strong>Evolução natural:</strong> no Dia 09 você pode transformar isso em agente que roda dia 1 de cada mês, puxa o CSV do email (quando o 99 manda), processa e manda relatório pro financeiro. Sem você tocar.</li>
+    </ol>
+
+    <div class="callout info" style="margin-top: 14px;"><strong>💡 Padrão que você vai reusar:</strong> CSV/Excel bruto → skill categoriza + detecta anomalias → relatório executivo. Mesmo padrão serve pra extrato de cartão corporativo, despesas de viagem, conciliação bancária. Aprende um, ganha cinco.</div>
   </div>
 </section>
 
@@ -1070,6 +1154,44 @@ consolidado de unidades.
     • ⚪ Ignorar<br><br>
     Pra cada item urgente, sugira resposta curta em rascunho. Me mande o resumo por email pro meu próprio endereço.</div>
     <p style="margin-top: 14px; color: var(--ink-dim); font-size: 14px;"><em>⚠️ Você precisa autorizar o Cowork a acessar o Outlook. Ele pede uma vez.</em></p>
+  </div>
+
+  <div class="mission bonus">
+    <div class="mission-label">💰 Caso estratégico · Dia 06</div>
+    <h4>Deck de Captação de investimento — do zero ao rascunho</h4>
+    <p>Esse é dos casos onde Cowork brilha: pesquisa de mercado + comparáveis + estrutura narrativa + primeiro rascunho do deck. Você não vai sair com o pitch final (isso leva semanas de iteração), mas vai sair com a espinha dorsal sólida e 60-70% do trabalho braçal feito.</p>
+
+    <div class="callout warn" style="margin-top: 14px;"><strong>🔐 Confidencialidade primeiro:</strong> pro Cowork, anonimize números sensíveis antes de colar — ou melhor, passe a estrutura do que quer e deixe ele preencher com pesquisa pública + placeholders pra você completar depois com dados reais do Cabana.</div>
+
+    <p style="margin-top: 14px;"><strong>Etapa 1 — Pesquisa de mercado e comparáveis (Cowork):</strong></p>
+    <div class="prompt">Estou preparando um deck de captação pra uma rede de hamburgueria premium em expansão no Brasil. Preciso de uma pesquisa de mercado estruturada. Me traga:<br><br>
+    (1) <strong>TAM/SAM/SOM</strong> do mercado de foodservice e segmento burger premium no Brasil (últimos dados disponíveis, cite fontes: Abrasel, Euromonitor, IBGE, relatórios IFB);<br>
+    (2) <strong>Tendências</strong> relevantes pro segmento — delivery, smash burger, dark kitchens, expansão de redes premium, consumo fora do lar pós-2023;<br>
+    (3) <strong>Comparáveis</strong> — 5 redes brasileiras e 3 internacionais com ticket médio, nº de unidades, modelo (franquia vs próprio), ritmo de expansão, valuations conhecidos quando houver;<br>
+    (4) <strong>Múltiplos de valuation</strong> típicos do setor (EV/EBITDA, EV/Revenue) em M&A e captações recentes no Brasil/LatAm;<br>
+    (5) <strong>Lista de fundos e family offices</strong> ativos em foodservice no Brasil nos últimos 24 meses com deals conhecidos.<br><br>
+    Entregue como doc Google Docs com fontes linkadas. Seja direto e use tabelas sempre que possível.</div>
+
+    <p style="margin-top: 18px;"><strong>Etapa 2 — Estrutura narrativa do deck (Claude.ai ou Cowork):</strong></p>
+    <div class="prompt">Com base na pesquisa que você acabou de entregar, proponha a estrutura de um deck de captação Series A/B pro Cabana Burger. Considere a audiência (fundos de PE e VC com tese em consumer/foodservice). Siga o padrão de deck de captação moderno brasileiro, 14-18 slides. Pra cada slide me entregue:<br><br>
+    • Título sugerido<br>
+    • Mensagem-chave em 1 frase<br>
+    • 3-5 bullets do conteúdo<br>
+    • Visual recomendado (gráfico, foto, número grande, tabela)<br>
+    • O que precisa de dados reais meus vs o que já dá pra completar agora<br><br>
+    Estrutura obrigatória: capa, problema/oportunidade, solução (Cabana em 1 slide), mercado, tração/números, modelo de negócio, unit economics, competição, time, roadmap de expansão, uso dos recursos, projeções, pedido (ticket de investimento), contato.</div>
+
+    <p style="margin-top: 18px;"><strong>Etapa 3 — Primeiro rascunho em PowerPoint (Claude Code com skill pptx):</strong></p>
+    <div class="prompt">Crie um PowerPoint em <code class="inline">01-financeiro/captacao/deck-cabana-v0.pptx</code> com os 16 slides da estrutura acima. Use a skill pptx. Deixe os slides com os títulos, subtítulos, e placeholders pros conteúdos que dependem dos meus números reais (marcar claramente com "[INSERIR: ...]"). Use visual limpo, fundo escuro ou off-white, tipografia moderna. Cores âncora: branco, preto, e um laranja burger como accent (#D84315 ou similar).</div>
+
+    <ol class="steps" style="margin-top: 18px;">
+      <li>Rode as 3 etapas no dia (90 min total — esse caso merece 1h30 em vez de 1h).</li>
+      <li>Abra o PPT, leia cada slide. Onde estiver "[INSERIR]", preencha com seus dados reais <strong>fora do Claude</strong> se forem confidenciais.</li>
+      <li>Evolua em iterações: dia seguinte peça <em>"revise o slide de unit economics e me sugira 3 formas melhores de apresentar"</em>.</li>
+      <li>Quando deck estiver maduro, crie skill <code class="inline">.claude\skills\deck-captacao\</code> com as decisões narrativas e de design que você tomou. Próxima captação, você parte do passo 70%.</li>
+    </ol>
+
+    <div class="callout info" style="margin-top: 14px;"><strong>🎯 Realidade do processo:</strong> deck bom pra captar é trabalho de 4-8 semanas com iterações. Claude te faz pular a parte braçal (estrutura, pesquisa, primeiro rascunho) e chegar rápido na parte que importa: a narrativa específica do Cabana, os números reais, e o ajuste por reunião com cada fundo. Use como <strong>acelerador</strong>, não como autor.</div>
   </div>
 </section>
 
@@ -1202,6 +1324,70 @@ consolidado de unidades.
   </div>
 
   <div class="callout info"><strong>🎯 Reality check:</strong> isso é um agente local. No dia 9 você sobe pra autonomia real: rodar sozinho em schedule.</div>
+
+  <div class="mission bonus">
+    <div class="mission-label">💸 Segundo agente · Dia 08</div>
+    <h4>Agente de Fluxo de Caixa projetado (13 semanas)</h4>
+    <p>Se ruptura de estoque é o agente que salva o Supply, esse é o que <strong>salva o CFO</strong>. Projeção rolling de caixa de 13 semanas é uma das ferramentas mais valiosas pra gestão financeira — e poucas empresas de médio porte mantêm bem. Você vai construir a sua.</p>
+
+    <div class="section" style="margin-top: 14px;">
+      <h3 style="font-size: 12px;">Arquitetura</h3>
+      <div class="diagram"><span class="hl">📥 INPUT</span>
+  saldo-bancos.xlsx              (posição atual por conta)
+  contas-receber-abertas.xlsx    (SAP B1: CR com vencimento)
+  contas-pagar-abertas.xlsx      (SAP B1: CP com vencimento)
+  faturamento-historico.xlsx     (Symphony: últimas 13 semanas)
+  compromissos-fixos.xlsx        (folha, aluguel, tributos, etc)
+        │
+        ▼
+<span class="hl2">🧠 CLAUDE CODE</span>
+  ├─ agrupa entradas/saídas por semana (13 semanas à frente)
+  ├─ projeta receita futura usando sazonalidade do histórico
+  ├─ calcula saldo projetado semana a semana
+  ├─ flagga semanas com saldo abaixo do colchão mínimo
+  └─ sugere ações: antecipar recebível, postergar pagamento, etc
+        │
+        ▼
+<span class="hl3">📤 OUTPUT</span>
+  fluxo-caixa-13sem-[YYYY-MM-DD].xlsx
+  alerta-caixa.md (se houver risco de estourar colchão)</div>
+    </div>
+
+    <ol class="steps" style="margin-top: 14px;">
+      <li>Pasta <code class="inline">C:\cabana-claude\01-financeiro\fluxo-caixa\</code>. Coloque as 5 planilhas (se não tiver os reais, peça pro Claude criar fictícios realistas).</li>
+
+      <li>No Claude Code:
+        <div class="prompt">Leia os 5 arquivos da pasta fluxo-caixa. Me explique o que entendeu de cada um e confirme:<br>
+        (1) chaves de cruzamento entre os arquivos;<br>
+        (2) qual data você tomou como "hoje" pra começar a projeção;<br>
+        (3) qual granularidade (semana comercial seg-sex ou calendar week);<br>
+        (4) se existem contas em moeda estrangeira ou se está tudo em BRL.<br><br>
+        Não projete ainda — valide primeiro.</div>
+      </li>
+
+      <li>Depois que alinhar:
+        <div class="prompt">Execute a projeção de 13 semanas:<br><br>
+        <strong>Entradas por semana</strong>: some CR com vencimento na semana + projeção de faturamento futuro (use média móvel de 8 semanas do histórico, ajustando por sazonalidade mensal se detectar padrão).<br><br>
+        <strong>Saídas por semana</strong>: some CP com vencimento na semana + compromissos fixos recorrentes.<br><br>
+        <strong>Saldo projetado</strong>: saldo inicial + entradas − saídas, rolando semana a semana.<br><br>
+        Me pergunte qual é o colchão mínimo desejado (em R$ ou em dias de OPEX).<br><br>
+        Gere <code class="inline">fluxo-caixa-13sem.xlsx</code> com:<br>
+        • Aba "Projeção" — tabela semanal com saldo inicial, entradas (detalhadas por origem), saídas (detalhadas por categoria), saldo final. Cor vermelha onde saldo &lt; colchão mínimo.<br>
+        • Aba "Alertas" — lista de semanas de risco e valor do déficit.<br>
+        • Aba "Premissas" — todas as premissas de projeção usadas, pra auditoria.<br>
+        • Aba "Sensibilidade" — cenário pessimista (−10% faturamento), base, otimista (+10%).<br><br>
+        Se houver semana abaixo do colchão, gere <code class="inline">alerta-caixa.md</code> com diagnóstico e 3 ações sugeridas (antecipação de recebíveis, renegociação de fornecedor, linha de crédito, etc.).</div>
+      </li>
+
+      <li>Revise com seu olhar de CFO. Premissas conservadoras demais? Ajuste. A sazonalidade que ele detectou bate com sua intuição? Confronte.</li>
+
+      <li>Empacote como skill <code class="inline">.claude\skills\fluxo-caixa-13sem\</code> com SKILL.md descrevendo o processo. Próxima semana, você só atualiza as planilhas de entrada e pede <em>"roda fluxo de caixa"</em>.</li>
+
+      <li><strong>Próximo nível (Dia 09):</strong> esse agente vira semanal, automático. Toda segunda 7h ele puxa os exports, roda projeção, e se houver semana de risco no horizonte, te manda email <em>antes</em> de você pedir. Esse é o tipo de coisa que muda como você dorme à noite.</li>
+    </ol>
+
+    <div class="callout tip" style="margin-top: 14px;"><strong>📈 Evolução natural:</strong> quando o MCP custom do SAP B1 estiver pronto (Pós-Dia 10), o agente deixa de precisar das planilhas intermediárias — puxa CR/CP direto do ERP. E aí você tem fluxo de caixa sempre vivo, em tempo real, sem ninguém exportar nada.</div>
+  </div>
 </section>
 
 <!-- DIA 9 -->
@@ -1356,7 +1542,7 @@ consolidado de unidades.
 │   ├── fabrica/
 │   └── pessoal/
 ├── 20-projetos/           <span class="hl2"># iniciativas com começo, meio e fim</span>
-│   ├── aquisicao-osasco/
+│   ├── nova-unidade-2025/
 │   └── mcp-sap-custom/
 ├── 30-recursos/           <span class="hl2"># referência: glossário, templates, playbooks</span>
 │   ├── glossario-cabana.md
@@ -1380,7 +1566,6 @@ consolidado de unidades.
       <span class="chip">#reuniao</span>
       <span class="chip">#contrato</span>
       <span class="chip">#cabana</span>
-      <span class="chip">#bortoleto</span>
       <span class="chip">#pessoal</span>
       <span class="chip">#ideia</span>
     </div>
@@ -1390,11 +1575,10 @@ consolidado de unidades.
   <div class="section">
     <h3>O pulo do gato: CLAUDE.md do vault</h3>
     <p>Esse arquivo é o que transforma Obsidian em "second brain com copiloto". Ensina o Claude a navegar suas notas, respeitar sua convenção, e propor conexões entre notas esparsas.</p>
-<pre class="code" data-lang="CLAUDE.md"><span class="cmt"># Second Brain — Victor / Cabana + Bortoleto</span>
+<pre class="code" data-lang="CLAUDE.md"><span class="cmt"># Second Brain — Victor / Cabana Burger</span>
 
 <span class="kw">## Quem sou</span>
 CFO Cabana Burger + Jurídico + TI + Supply + Fábrica.
-Também atuo no Grupo Bortoleto (Havaianas).
 Trabalho em PT-BR. Valores em BRL. Datas DD/MM/AAAA.
 
 <span class="kw">## Estrutura do vault</span>
@@ -1405,7 +1589,7 @@ Trabalho em PT-BR. Valores em BRL. Datas DD/MM/AAAA.
 - 40-diario: daily notes (uma por dia útil).
 
 <span class="kw">## Convenções de nota</span>
-- Nome em kebab-case: analise-osasco-jun2025.md
+- Nome em kebab-case: analise-margem-jun2025.md
 - Primeiro H1 = título humano.
 - Linka liberalmente: [[nome-nota]].
 - Tags inline (#decisao, #aprendizado, #pendente).
@@ -1447,7 +1631,7 @@ Trabalho em PT-BR. Valores em BRL. Datas DD/MM/AAAA.
 
     <p style="margin-top: 18px;"><strong>🔍 Workflow 3 — Busca semântica + síntese</strong></p>
     <p>Isso é ouro puro. Quando você precisa lembrar "o que eu já pensei sobre X":</p>
-    <div class="prompt">Busque no vault inteiro tudo que se conecta a "aquisição de franquia Havaianas". Me traga lista de notas relevantes, backlinks entre elas, e um resumo executivo em 200 palavras do meu pensamento atual sobre o tema. Destaque contradições ou decisões pendentes que eu não resolvi ainda.</div>
+    <div class="prompt">Busque no vault inteiro tudo que se conecta a "estratégia de abertura de novas unidades". Me traga lista de notas relevantes, backlinks entre elas, e um resumo executivo em 200 palavras do meu pensamento atual sobre o tema. Destaque contradições ou decisões pendentes que eu não resolvi ainda.</div>
   </div>
 
   <div class="section">
@@ -1455,7 +1639,7 @@ Trabalho em PT-BR. Valores em BRL. Datas DD/MM/AAAA.
     <table class="ref">
       <tr><th>Artefato atual</th><th>Vai pra onde no vault</th></tr>
       <tr><td>Análise de DRE do Dia 04</td><td><code>10-areas/financeiro/</code> com tag <code>#review</code>. Claude Code escreve direto de <code>01-financeiro/</code> pra lá.</td></tr>
-      <tr><td>Valuation Osasco</td><td><code>20-projetos/aquisicao-osasco/</code> — vira hub com backlinks pros documentos e decisões.</td></tr>
+      <tr><td>Plano de nova unidade</td><td><code>20-projetos/nova-unidade-2025/</code> — vira hub com backlinks pros documentos e decisões.</td></tr>
       <tr><td>Skills de <code>.claude/skills/</code></td><td>Copiar README em <code>30-recursos/playbooks/</code> — pra você relembrar quais skills existem.</td></tr>
       <tr><td>Contratos do Dia 04 Jurídico</td><td><code>10-areas/juridico/</code> com tag <code>#contrato</code>. Notas de análise, não os PDFs.</td></tr>
       <tr><td>Roadmap 90 dias do Dia 10</td><td><code>20-projetos/roadmap-q3.md</code> com tags de cada iniciativa.</td></tr>
